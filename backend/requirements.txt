@@ -1,0 +1,11 @@
+ccxt
+fastapi
+uvicorn
+pandas
+numpy
+sqlalchemy
+cryptography
+pydantic
+websockets
+python-multipart
+asyncio
